@@ -1,8 +1,9 @@
 1. Install [Java](http://www.java.com).
 1. Install & Run [DavMail](http://sourceforge.net/projects/davmail/files/davmail/).
-1. Configure OWA (Exchange) URL to your exchange server's URL and press Save. *If you don't know your company's OWA URL, you can find it by clicking File > Info in the Window Outlook app*.
+1. Configure OWA (Exchange) URL to your exchange server's URL and click "Save".
+     *If you don't know your company's OWA URL, you can find it by clicking File > Info in the Window Outlook app*.
 1. Install & Run [Thunderbird](http://www.mozilla.org/thunderbird/‎).
-1. In Thunderbird, Skip any intro screen and click menu, then addons.  Search for and install the "Lightning" addon, then restart Thunderbird.
+1. In Thunderbird, Skip any intro screen and click Menu, then Addons.  Search for and install the "Lightning" addon, then restart Thunderbird.
 1. This time, click "Use my existing email" on the intro screen.  Fill in your name, email address, and Active Directory / Exchange password, then click "Continue".
 1. As soon as it starts searching for settings, override it by clicking "Manual Config".
 1. In the manual configuration section, enter the following:
