@@ -135,8 +135,7 @@ Modify the configuration for nginx "nano /etc/nginx/sites-available/default":
 	}
 
 
-Create a text page "nano /usr/share/nginx/www/default.aspx":
-nano /usr/share/nginx/NET.aspx
+Create a text page by typing "nano /usr/share/nginx/www/default.aspx"  Add the following contents:
 
 	<%@ Page Language="C#" AutoEventWireup="true" %>
 
