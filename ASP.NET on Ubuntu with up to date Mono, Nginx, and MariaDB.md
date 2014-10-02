@@ -1,4 +1,4 @@
-Log in to your Ubuntu box as root.  The default ubuntu packages for Nginx and Mono are prehistoric, so add the following lines to the bottom of "nano /etc/apt/sources.list":
+Log in to your Ubuntu box as root.  The default ubuntu packages for Nginx and Mono are prehistoric, so run "nano /etc/apt/sources.list" then add the following lines to the bottom of the file:
     
     #Nginx
     deb http://nginx.org/packages/mainline/ubuntu/ 
