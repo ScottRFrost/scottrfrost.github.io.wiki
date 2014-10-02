@@ -141,7 +141,7 @@ nano /usr/share/nginx/NET.aspx
 	<%@ Page Language="C#" AutoEventWireup="true" %>
 
 	<!DOCTYPE html>
-	<html xmlns="http://www.w3.org/1999/xhtml">
+	<html>
 	<head runat="server">
 		<title>Mono Test</title>
 	</head>
