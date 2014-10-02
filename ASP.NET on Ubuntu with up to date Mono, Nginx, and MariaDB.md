@@ -1,4 +1,4 @@
-Log in to your Ubuntu box as root.  Add the following lines to /etc/apt/sources.list:
+Log in to your Ubuntu box as root.  The default ubuntu packages for Nginx and Mono are prehistoric, so add the following lines to /etc/apt/sources.list:
     
     #Nginx
     deb http://nginx.org/packages/mainline/ubuntu/ 
@@ -12,7 +12,7 @@ Log in to your Ubuntu box as root.  Add the following lines to /etc/apt/sources.
 
 Then run the following commands (still as root):
 
-    apt-get update && apt-get install nginx mariadb-server mono-opt mono-xsp-opt
+    apt-get update && apt-get install nginx mono-opt mono-xsp-opt mariadb-server
 
 
 Create the following configuration file by typing "mkdir /etc/mono/fastcgi4 && nano /etc/mono/fastcgi4/default.webapp".  This file is where you'll add more apps later if you add more nginx sites:
