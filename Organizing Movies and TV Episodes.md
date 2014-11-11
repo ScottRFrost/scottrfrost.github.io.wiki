@@ -1,11 +1,11 @@
 ## Preparation
-1. Download the latest filebot from https://www.filebot.net/#download
-1. Create a "Movies" and "TV" folder, along with any directories you'd like to categorize them under
+* Download the latest filebot from https://www.filebot.net/#download
+* Create a "Movies" and "TV" folder, along with any directories you'd like to categorize them under
 
 ## Movies
-1. Open filebot, make sure you have Rename selected on the left side, then right click the left (Original Files) pane and click Edit Format
-1. Click the "Switch to XX" in the bottom left corner until you're in Movie Format
-1. Paste the following into the format box (don't worry that it's single line, it'll all fit) substituting your drive letter:
+* Open filebot, make sure you have Rename selected on the left side, then right click the left (Original Files) pane and click Edit Format
+* Click the "Switch to XX" in the bottom left corner until you're in Movie Format
+* Paste the following into the format box (don't worry that it's single line, it'll all fit) substituting your drive letter:
 
 >     F:\Array\Movies\{
         if (genres.contains('Romance')) {'Chick Flick'}
@@ -22,9 +22,9 @@
         else 'Action'
      }\{n} ({y})
 
-1. Click "Use Format", then click "Load" on the Original Files pane and browse to your source folder.
-1. Under the New Names pane, click "Fetch Data", then select "TheMovieDB".  
-1. After a moment the proposed new names should appear.  Click the "Rename" arrow between the two panes, and accept the fixes for invalid file names.
+* Click "Use Format", then click "Load" on the Original Files pane and browse to your source folder.
+* Under the New Names pane, click "Fetch Data", then select "TheMovieDB".  
+* After a moment the proposed new names should appear.  Click the "Rename" arrow between the two panes, and accept the fixes for invalid file names.
 
 ## TV
 Follow a similar process to movies above, but switch to Episode Format and specify the following format:
