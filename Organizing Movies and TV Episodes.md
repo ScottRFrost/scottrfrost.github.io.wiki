@@ -1,6 +1,6 @@
 ## Preparation
-Download the latest filebot from https://www.filebot.net/#download
-Create a "Movies" and "TV" folder, along with any directories you'd like to categorize them under
+1. Download the latest filebot from https://www.filebot.net/#download
+1. Create a "Movies" and "TV" folder, along with any directories you'd like to categorize them under
 
 ## Movies
 1. Open filebot, make sure you have Rename selected on the left side, then right click the left (Original Files) pane and click Edit Format
