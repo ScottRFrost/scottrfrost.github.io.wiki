@@ -7,6 +7,8 @@ Open the nuget console and execute these to remove front end libs:
     uninstall-package Microsoft.AspNet.Web.Optimization
     uninstall-package WebGrease
     uninstall-package bootstrap
+    uninstall-package Microsoft.jQuery.Unobtrusive.Validation
+    uninstall-package jquery.validation
     uninstall-package jquery
     uninstall-package antlr
     update-package
