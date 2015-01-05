@@ -1,4 +1,4 @@
-Create a new ASP.NET project, select Web API.
+Create a new ASP.NET project, select Web API.  Select No Authentication.
 
 Open the nuget console and execute these to remove front end libs:
 
